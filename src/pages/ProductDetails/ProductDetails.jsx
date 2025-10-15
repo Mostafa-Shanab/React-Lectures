@@ -8,6 +8,7 @@ import useFetchingData from "../../hooks/useFetchingData";
 const URL = "https://fakestoreapi.com/products/";
 
 function ProductDetails() {
+  console.log("🚀 ~ ProductDetails Component")
   const { isLoading, isError, productData, getProductDetails } =
     useFetchingData(URL);
 

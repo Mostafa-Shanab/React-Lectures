@@ -1,9 +1,10 @@
 import { Container } from "react-bootstrap";
-import "./TheFooter.css";
+
+import classes from "./TheFooter.module.css";
 
 function TheFooter() {
   return (
-    <footer>
+    <footer className={classes["cstm-bg"]}>
       <Container>
         <p className="text-center">react project copyright</p>
       </Container>

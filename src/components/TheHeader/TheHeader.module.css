@@ -1,0 +1,16 @@
+/* To edit global classes */
+:global(.nav-item a) {
+  /* color: black; */
+}
+:global(.nav-item a.active) {
+  color: blue;
+}
+
+.cstm-bg {
+  color: red;
+}
+.child-item {
+  composes: cstm-bg;
+  background-color: green;
+  /* composes: header from "../TheFooter/TheFooter.module.css" */
+}
